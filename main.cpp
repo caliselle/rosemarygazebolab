@@ -16,12 +16,6 @@ void collect_triples() {
     (void)total;
 }
 
-void shift_left() {
-    unsigned int n = 7u;
-    unsigned int shifted = n << 4;
-    (void)shifted;
-}
-
 void count_vowels() {
     std::string text = "prism bridge";
     int vowels = 0;
@@ -33,17 +27,16 @@ void count_vowels() {
 }
 
 extern "C" int calm_crescent();
-extern "C" void ivory_bridge();
-extern "C" void mellow_quartz();
-extern "C" void mellow_haven();
+extern "C" void still_haven();
+extern "C" void gentle_orbit();
+extern "C" void sable_haven();
 
 int main() {
     xor_checksum();
     collect_triples();
-    shift_left();
     count_vowels();
-    ivory_bridge();
-    mellow_quartz();
-    mellow_haven();
+    still_haven();
+    gentle_orbit();
+    sable_haven();
     return calm_crescent();
 }
