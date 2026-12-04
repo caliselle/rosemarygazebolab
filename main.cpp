@@ -67,9 +67,21 @@ void is_palindrome() {
     (void)palindrome;
 }
 
+void max_of_two() {
+    int a = 33, b = 57;
+    int m = (a > b) ? a : b;
+    (void)m;
+}
+
+void is_even() {
+    int n = 256;
+    bool even = (n % 2 == 0);
+    (void)even;
+}
+
 extern "C" int calm_crescent();
-extern "C" void bright_thicket();
-extern "C" void silver_compass();
+extern "C" void silver_signal();
+extern "C" void ivory_haven();
 
 int main() {
     xor_checksum();
@@ -79,7 +91,9 @@ int main() {
     fibonacci_sum();
     text_contains();
     is_palindrome();
-    bright_thicket();
-    silver_compass();
+    max_of_two();
+    is_even();
+    silver_signal();
+    ivory_haven();
     return calm_crescent();
 }
