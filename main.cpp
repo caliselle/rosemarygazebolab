@@ -26,17 +26,35 @@ void count_vowels() {
     (void)vowels;
 }
 
+void shift_left() {
+    unsigned int n = 7u;
+    unsigned int shifted = n << 4;
+    (void)shifted;
+}
+
+void fibonacci_sum() {
+    int f0 = 0, f1 = 1;
+    int acc = 0;
+    for (int i = 0; i < 10; ++i) {
+        acc += f0;
+        int next = f0 + f1;
+        f0 = f1;
+        f1 = next;
+    }
+    (void)acc;
+}
+
 extern "C" int calm_crescent();
-extern "C" void still_haven();
-extern "C" void gentle_orbit();
-extern "C" void sable_haven();
+extern "C" void subtle_delta();
+extern "C" void eager_orbit();
 
 int main() {
     xor_checksum();
     collect_triples();
     count_vowels();
-    still_haven();
-    gentle_orbit();
-    sable_haven();
+    shift_left();
+    fibonacci_sum();
+    subtle_delta();
+    eager_orbit();
     return calm_crescent();
 }
